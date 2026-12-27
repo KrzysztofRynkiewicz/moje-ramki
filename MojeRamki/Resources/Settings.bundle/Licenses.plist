@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>Type</key><string>PSGroupSpecifier</string>
+			<key>Title</key><string>Moje ramki</string>
+			<key>FooterText</key><string>Wolne oprogramowanie na licencji GNU GPL w wersji 3. Można je dalej rozpowszechniać i zmieniać na warunkach tej licencji. Program jest udostępniany BEZ ŻADNEJ GWARANCJI. Pełny tekst licencji znajduje się w pliku LICENSE dołączonym do aplikacji i jej kodu źródłowego oraz na stronie https://www.gnu.org/licenses/gpl-3.0.html.
+
+Aplikacja jest niezależna i nie jest powiązana z Frameo ani Trifork ani przez nie wspierana.</string>
+		</dict>
+		<dict>
+			<key>Type</key><string>PSGroupSpecifier</string>
+			<key>Title</key><string>unframeo</string>
+			<key>FooterText</key><string>Obsługa protokołu Frameo jest przeniesiona do języka Swift z programu unframeo.
+Copyright (C) 2026 Borje Granberg. GNU GPL w wersji 3 lub nowszej.
+https://github.com/borje/unframeo</string>
+		</dict>
+		<dict>
+			<key>Type</key><string>PSGroupSpecifier</string>
+			<key>Title</key><string>opensdg</string>
+			<key>FooterText</key><string>Pierwowzór obsługi SecureDeviceGrid w unframeo.
+Copyright (C) Pavel Fedin. GNU GPL w wersji 3. README projektu zawiera zakaz komercyjnego użycia; Moje ramki nie dodają własnego.
+https://github.com/Sonic-Amiga/opensdg</string>
+		</dict>
+		<dict>
+			<key>Type</key><string>PSGroupSpecifier</string>
+			<key>Title</key><string>TweetNaCl 20140427</string>
+			<key>FooterText</key><string>Daniel J. Bernstein, Bernard van Gastel, Wesley Janssen, Tanja Lange, Peter Schwabe, Sjaak Smetsers. Domena publiczna.
+https://tweetnacl.cr.yp.to</string>
+		</dict>
+		<dict>
+			<key>Type</key><string>PSGroupSpecifier</string>
+			<key>Title</key><string>Bricolage Grotesque, Figtree</string>
+			<key>FooterText</key><string>Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage).
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree).
+SIL Open Font License 1.1. Teksty licencji są dołączone do aplikacji.</string>
+		</dict>
+	</array>
+</dict>
+</plist>

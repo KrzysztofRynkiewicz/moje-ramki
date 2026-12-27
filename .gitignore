@@ -1,0 +1,23 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcresult
+TestSupport/fakeframe/.work/
+
+# Signing material and local secrets must never be committed.
+.env
+.env.*
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.xcarchive
+*.ipa
+*.dSYM/
+*.log
+*.xcuserstate
